@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SubhadipAndDipanwita//Wedding//EN
+BEGIN:VEVENT
+UID:subhadip-dipanwita-20270118@wedding
+DTSTAMP:20261214T120000Z
+DTSTART:20270118T150000Z
+DTEND:20270118T203000Z
+SUMMARY:Wedding of Subhadip Samanta & Dipanwita Jana
+DESCRIPTION:Baraat at 8:30 PM IST, Sacred Pheras at 11:00 PM IST. With love, the Samanta & Jana families.
+LOCATION:Belechata, Lakshi, Khejuri, Purba Medinipur, 721430
+END:VEVENT
+END:VCALENDAR
